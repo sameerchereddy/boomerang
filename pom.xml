@@ -63,6 +63,8 @@
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <lombok.version>1.18.38</lombok.version>
+        <!-- Docker 29+ (GitHub runners) rejects the API 1.32 client in Testcontainers < 1.21.4 -->
+        <testcontainers.version>1.21.4</testcontainers.version>
         <jjwt.version>0.12.6</jjwt.version>
         <spring-retry.version>2.0.11</spring-retry.version>
         <commons-codec.version>1.17.1</commons-codec.version>
