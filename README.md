@@ -10,10 +10,10 @@
 
 <p align="center">
   <a href=".github/assets/boomerang-trailer.mp4">
-    <img src=".github/assets/boomerang-trailer.jpg" alt="Boomerang trailer: you throw it out, it comes back (click to play, 20s)" width="100%">
+    <img src=".github/assets/boomerang-trailer.jpg" alt="Boomerang trailer: you throw it out, it comes back (click to play, 23s)" width="100%">
   </a>
   <br>
-  <sub>▶ <a href=".github/assets/boomerang-trailer.mp4">Watch the 20-second trailer</a></sub>
+  <sub>▶ <a href=".github/assets/boomerang-trailer.mp4">Watch the trailer (23s)</a></sub>
 </p>
 
 Like a boomerang — you throw something out and it comes back to you.
