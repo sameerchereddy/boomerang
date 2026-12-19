@@ -8,6 +8,14 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![GitHub Stars](https://img.shields.io/github/stars/sameerchereddy/boomerang?style=social)](https://github.com/sameerchereddy/boomerang/stargazers)
 
+<p align="center">
+  <a href=".github/assets/boomerang-trailer.mp4">
+    <img src=".github/assets/boomerang-trailer.jpg" alt="Boomerang trailer: you throw it out, it comes back (click to play, 23s)" width="100%">
+  </a>
+  <br>
+  <sub>▶ <a href=".github/assets/boomerang-trailer.mp4">Watch the trailer (23s)</a></sub>
+</p>
+
 Like a boomerang — you throw something out and it comes back to you.
 
 You POST a request. Boomerang returns a `202` in under 50 ms. Your handler runs in the background. When it's done, the result flies back to whatever URL you gave it. That's it.
